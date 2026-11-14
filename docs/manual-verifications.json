@@ -1,0 +1,6 @@
+[
+  { "id": "fedora-pkg-guidelines", "method": "Chrome", "status": 200, "pageTitle": "Fedora Packaging Guidelines :: Fedora Docs", "finalUrl": "https://docs.fedoraproject.org/en-US/packaging-guidelines/", "checked": "2026-11-13" },
+  { "id": "fedora-rpm-tutorial", "method": "Chrome", "status": 200, "pageTitle": "Packaging Tutorial 2: GNU Hello :: Fedora Docs", "finalUrl": "https://docs.fedoraproject.org/en-US/package-maintainers/Packaging_Tutorial_2_GNU_Hello/", "checked": "2026-11-13" },
+  { "id": "fedora-maintainer-docs", "method": "Chrome", "status": 200, "pageTitle": "Fedora Package Maintainers :: Fedora Docs", "finalUrl": "https://docs.fedoraproject.org/en-US/package-maintainers/", "checked": "2026-11-13" },
+  { "id": "fedora-selinux-quick", "method": "Chrome", "status": 200, "pageTitle": "Getting started with SELinux :: Fedora Docs", "finalUrl": "https://docs.fedoraproject.org/en-US/quick-docs/selinux-getting-started/", "checked": "2026-11-13" }
+]

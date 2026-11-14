@@ -1,0 +1,976 @@
+[
+  {
+    "id": "man-pages",
+    "url": "https://man7.org/linux/man-pages/",
+    "status": 200,
+    "finalUrl": "https://man7.org/linux/man-pages/",
+    "pageTitle": "Linux man pages online",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "kernel-docs",
+    "url": "https://docs.kernel.org/",
+    "status": 200,
+    "finalUrl": "https://docs.kernel.org/",
+    "pageTitle": "The Linux Kernel documentation — The Linux Kernel documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "kernel-mm",
+    "url": "https://docs.kernel.org/mm/",
+    "status": 200,
+    "finalUrl": "https://docs.kernel.org/mm/",
+    "pageTitle": "Memory Management Documentation — The Linux Kernel documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "kernel-initramfs",
+    "url": "https://docs.kernel.org/filesystems/ramfs-rootfs-initramfs.html",
+    "status": 200,
+    "finalUrl": "https://docs.kernel.org/filesystems/ramfs-rootfs-initramfs.html",
+    "pageTitle": "Ramfs, rootfs and initramfs — The Linux Kernel documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "kernel-params",
+    "url": "https://docs.kernel.org/admin-guide/kernel-parameters.html",
+    "status": 200,
+    "finalUrl": "https://docs.kernel.org/admin-guide/kernel-parameters.html",
+    "pageTitle": "The kernel’s command-line parameters — The Linux Kernel documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "kernel-vfs",
+    "url": "https://docs.kernel.org/filesystems/vfs.html",
+    "status": 200,
+    "finalUrl": "https://docs.kernel.org/filesystems/vfs.html",
+    "pageTitle": "Overview of the Linux Virtual File System — The Linux Kernel documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "kernel-cgroup-v2",
+    "url": "https://docs.kernel.org/admin-guide/cgroup-v2.html",
+    "status": 200,
+    "finalUrl": "https://docs.kernel.org/admin-guide/cgroup-v2.html",
+    "pageTitle": "Control Group v2 — The Linux Kernel documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "kernel-howto",
+    "url": "https://docs.kernel.org/process/howto.html",
+    "status": 200,
+    "finalUrl": "https://docs.kernel.org/process/howto.html",
+    "pageTitle": "HOWTO do Linux kernel development — The Linux Kernel documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "kernel-ftrace",
+    "url": "https://docs.kernel.org/trace/ftrace.html",
+    "status": 200,
+    "finalUrl": "https://docs.kernel.org/trace/ftrace.html",
+    "pageTitle": "ftrace - Function Tracer — The Linux Kernel documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "kernel-drm-intro",
+    "url": "https://docs.kernel.org/gpu/introduction.html",
+    "status": 200,
+    "finalUrl": "https://docs.kernel.org/gpu/introduction.html",
+    "pageTitle": "Introduction — The Linux Kernel documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "man-syscalls",
+    "url": "https://man7.org/linux/man-pages/man2/syscalls.2.html",
+    "status": 200,
+    "finalUrl": "https://man7.org/linux/man-pages/man2/syscalls.2.html",
+    "pageTitle": "syscalls(2) - Linux manual page",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "man-execve",
+    "url": "https://man7.org/linux/man-pages/man2/execve.2.html",
+    "status": 200,
+    "finalUrl": "https://man7.org/linux/man-pages/man2/execve.2.html",
+    "pageTitle": "execve(2) - Linux manual page",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "man-mmap",
+    "url": "https://man7.org/linux/man-pages/man2/mmap.2.html",
+    "status": 200,
+    "finalUrl": "https://man7.org/linux/man-pages/man2/mmap.2.html",
+    "pageTitle": "mmap(2) - Linux manual page",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "man-proc",
+    "url": "https://man7.org/linux/man-pages/man5/proc.5.html",
+    "status": 200,
+    "finalUrl": "https://man7.org/linux/man-pages/man5/proc.5.html",
+    "pageTitle": "proc(5) - Linux manual page",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "man-unix",
+    "url": "https://man7.org/linux/man-pages/man7/unix.7.html",
+    "status": 200,
+    "finalUrl": "https://man7.org/linux/man-pages/man7/unix.7.html",
+    "pageTitle": "unix(7) - Linux manual page",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "man-namespaces",
+    "url": "https://man7.org/linux/man-pages/man7/namespaces.7.html",
+    "status": 200,
+    "finalUrl": "https://man7.org/linux/man-pages/man7/namespaces.7.html",
+    "pageTitle": "namespaces(7) - Linux manual page",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "man-capabilities",
+    "url": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "status": 200,
+    "finalUrl": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "pageTitle": "capabilities(7) - Linux manual page",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "man-signal",
+    "url": "https://man7.org/linux/man-pages/man7/signal.7.html",
+    "status": 200,
+    "finalUrl": "https://man7.org/linux/man-pages/man7/signal.7.html",
+    "pageTitle": "signal(7) - Linux manual page",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "man-ldso",
+    "url": "https://man7.org/linux/man-pages/man8/ld.so.8.html",
+    "status": 200,
+    "finalUrl": "https://man7.org/linux/man-pages/man8/ld.so.8.html",
+    "pageTitle": "ld.so(8) - Linux manual page",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "man-elf",
+    "url": "https://man7.org/linux/man-pages/man5/elf.5.html",
+    "status": 200,
+    "finalUrl": "https://man7.org/linux/man-pages/man5/elf.5.html",
+    "pageTitle": "elf(5) - Linux manual page",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "man-pam",
+    "url": "https://man7.org/linux/man-pages/man8/pam.8.html",
+    "status": 200,
+    "finalUrl": "https://man7.org/linux/man-pages/man8/pam.8.html",
+    "pageTitle": "PAM(8) - Linux manual page",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "man-pamconf",
+    "url": "https://man7.org/linux/man-pages/man5/pam.conf.5.html",
+    "status": 200,
+    "finalUrl": "https://man7.org/linux/man-pages/man5/pam.conf.5.html",
+    "pageTitle": "pam.conf(5) - Linux manual page",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "linux-pam-sag",
+    "url": "https://github.com/linux-pam/linux-pam/blob/master/doc/sag/Linux-PAM_SAG.xml",
+    "status": 200,
+    "finalUrl": "https://github.com/linux-pam/linux-pam/blob/master/doc/sag/Linux-PAM_SAG.xml",
+    "pageTitle": "linux-pam/doc/sag/Linux-PAM_SAG.xml at master · linux-pam/linux-pam · GitHub",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "systemd-man",
+    "url": "https://www.freedesktop.org/software/systemd/man/latest/",
+    "status": 200,
+    "finalUrl": "https://www.freedesktop.org/software/systemd/man/latest/",
+    "pageTitle": "systemd.index",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "systemd-unit",
+    "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html",
+    "status": 200,
+    "finalUrl": "https://www.freedesktop.org/software/systemd/man/latest/systemd.unit.html",
+    "pageTitle": "systemd.unit",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "systemd-service",
+    "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html",
+    "status": 200,
+    "finalUrl": "https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html",
+    "pageTitle": "systemd.service",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "systemd-exec",
+    "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html",
+    "status": 200,
+    "finalUrl": "https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html",
+    "pageTitle": "systemd.exec",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "systemd-socket",
+    "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html",
+    "status": 200,
+    "finalUrl": "https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html",
+    "pageTitle": "systemd.socket",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "udev-man",
+    "url": "https://www.freedesktop.org/software/systemd/man/latest/udev.html",
+    "status": 200,
+    "finalUrl": "https://www.freedesktop.org/software/systemd/man/latest/udev.html",
+    "pageTitle": "udev",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "busctl-man",
+    "url": "https://www.freedesktop.org/software/systemd/man/latest/busctl.html",
+    "status": 200,
+    "finalUrl": "https://www.freedesktop.org/software/systemd/man/latest/busctl.html",
+    "pageTitle": "busctl",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "dbus-spec",
+    "url": "https://dbus.freedesktop.org/doc/dbus-specification.html",
+    "status": 200,
+    "finalUrl": "https://dbus.freedesktop.org/doc/dbus-specification.html",
+    "pageTitle": "D-Bus Specification",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "dbus-tutorial",
+    "url": "https://dbus.freedesktop.org/doc/dbus-tutorial.html",
+    "status": 200,
+    "finalUrl": "https://dbus.freedesktop.org/doc/dbus-tutorial.html",
+    "pageTitle": "D-Bus Tutorial",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "polkit-manual",
+    "url": "https://polkit.pages.freedesktop.org/polkit/",
+    "status": 200,
+    "finalUrl": "https://polkit.pages.freedesktop.org/polkit/",
+    "pageTitle": "polkit Reference Manual: polkit Reference Manual",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "polkit-8",
+    "url": "https://polkit.pages.freedesktop.org/polkit/polkit.8.html",
+    "status": 200,
+    "finalUrl": "https://polkit.pages.freedesktop.org/polkit/polkit.8.html",
+    "pageTitle": "polkit: polkit Reference Manual",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "wayland-protocol",
+    "url": "https://wayland.freedesktop.org/docs/book/Protocol.html",
+    "status": 200,
+    "finalUrl": "https://wayland.freedesktop.org/docs/book/Protocol.html",
+    "pageTitle": "Wayland Protocol and Model of Operation - Wayland",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "wayland-explorer",
+    "url": "https://wayland.app/protocols/",
+    "status": 200,
+    "finalUrl": "https://wayland.app/protocols/",
+    "pageTitle": "Wayland Protocol Documentation | Wayland Explorer",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "xdg-portal",
+    "url": "https://flatpak.github.io/xdg-desktop-portal/docs/",
+    "status": 200,
+    "finalUrl": "https://flatpak.github.io/xdg-desktop-portal/docs/",
+    "pageTitle": "XDG Desktop Portal",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "libinput-docs",
+    "url": "https://wayland.freedesktop.org/libinput/doc/latest/",
+    "status": 200,
+    "finalUrl": "https://wayland.freedesktop.org/libinput/doc/latest/",
+    "pageTitle": "libinput &mdash; libinput 1.32.0 documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "libfprint-manual",
+    "url": "https://fprint.freedesktop.org/libfprint-stable/",
+    "status": 200,
+    "finalUrl": "https://fprint.freedesktop.org/libfprint-stable/",
+    "pageTitle": "libfprint Reference Manual: libfprint Reference Manual",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "fprint-project",
+    "url": "https://fprint.freedesktop.org/",
+    "status": 200,
+    "finalUrl": "https://fprint.freedesktop.org/",
+    "pageTitle": "Fingerprint reader support",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "elf-gabi",
+    "url": "https://gabi.xinuos.com/elf/",
+    "status": 200,
+    "finalUrl": "https://gabi.xinuos.com/elf/",
+    "pageTitle": "ELF Object File Format — gABI documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "x86-64-psabi",
+    "url": "https://gitlab.com/x86-psABIs/x86-64-ABI",
+    "status": 200,
+    "finalUrl": "https://gitlab.com/x86-psABIs/x86-64-ABI",
+    "pageTitle": "x86 psABIs / x86-64 psABI · GitLab",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "itanium-cxx-abi",
+    "url": "https://itanium-cxx-abi.github.io/cxx-abi/abi.html",
+    "status": 200,
+    "finalUrl": "https://itanium-cxx-abi.github.io/cxx-abi/abi.html",
+    "pageTitle": "Itanium C++ ABI",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "gcc-cxx-status",
+    "url": "https://gcc.gnu.org/projects/cxx-status.html",
+    "status": 200,
+    "finalUrl": "https://gcc.gnu.org/projects/cxx-status.html",
+    "pageTitle": "C++ Standards Support in GCC - GNU Project",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "libstdcxx-docs",
+    "url": "https://gcc.gnu.org/onlinedocs/libstdc++/",
+    "status": 200,
+    "finalUrl": "https://gcc.gnu.org/onlinedocs/libstdc++/",
+    "pageTitle": "The GNU C++ Library",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "libstdcxx-status",
+    "url": "https://gcc.gnu.org/onlinedocs/libstdc++/manual/status.html",
+    "status": 200,
+    "finalUrl": "https://gcc.gnu.org/onlinedocs/libstdc++/manual/status.html",
+    "pageTitle": "Chapter 1. Status",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "libstdcxx-abi",
+    "url": "https://gcc.gnu.org/onlinedocs/libstdc++/manual/abi.html",
+    "status": 200,
+    "finalUrl": "https://gcc.gnu.org/onlinedocs/libstdc++/manual/abi.html",
+    "pageTitle": "ABI Policy and Guidelines",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "gcc-manual",
+    "url": "https://gcc.gnu.org/onlinedocs/",
+    "status": 200,
+    "finalUrl": "https://gcc.gnu.org/onlinedocs/",
+    "pageTitle": "GCC online documentation - GNU Project",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "meson-docs",
+    "url": "https://mesonbuild.com/",
+    "status": 200,
+    "finalUrl": "https://mesonbuild.com/",
+    "pageTitle": "The Meson Build system",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "meson-quick",
+    "url": "https://mesonbuild.com/Quick-guide.html",
+    "status": 200,
+    "finalUrl": "https://mesonbuild.com/Quick-guide.html",
+    "pageTitle": "Quickstart Guide",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "meson-deps",
+    "url": "https://mesonbuild.com/Dependencies.html",
+    "status": 200,
+    "finalUrl": "https://mesonbuild.com/Dependencies.html",
+    "pageTitle": "Dependencies",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "ninja-manual",
+    "url": "https://ninja-build.org/manual.html",
+    "status": 200,
+    "finalUrl": "https://ninja-build.org/manual.html",
+    "pageTitle": "The Ninja build system",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "rpm-spec",
+    "url": "https://rpm.org/docs/latest/manual/spec.html",
+    "status": 200,
+    "finalUrl": "https://rpm.org/docs/latest/manual/spec.html",
+    "pageTitle": "rpm.org - Spec file format",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "rpm-docs",
+    "url": "https://rpm.org/docs/",
+    "status": 200,
+    "finalUrl": "https://rpm.org/docs/",
+    "pageTitle": "rpm.org - Documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "mock-docs",
+    "url": "https://rpm-software-management.github.io/mock/",
+    "status": 200,
+    "finalUrl": "https://rpm-software-management.github.io/mock/",
+    "pageTitle": "Mock | A ‘simple’ chroot build environment manager for building RPMs.",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "dnf5-docs",
+    "url": "https://dnf5.readthedocs.io/en/stable/",
+    "status": 200,
+    "finalUrl": "https://dnf5.readthedocs.io/en/stable/",
+    "pageTitle": "Welcome to DNF5’s documentation! &mdash; dnf5 documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "dnf5-conf",
+    "url": "https://dnf5.readthedocs.io/en/stable/dnf5.conf.5.html",
+    "status": 200,
+    "finalUrl": "https://dnf5.readthedocs.io/en/stable/dnf5.conf.5.html",
+    "pageTitle": "DNF5 Configuration Reference &mdash; dnf5 documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "oci-runtime-spec",
+    "url": "https://github.com/opencontainers/runtime-spec",
+    "status": 200,
+    "finalUrl": "https://github.com/opencontainers/runtime-spec",
+    "pageTitle": "GitHub - opencontainers/runtime-spec: OCI Runtime Specification · GitHub",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "oci-config-linux",
+    "url": "https://github.com/opencontainers/runtime-spec/blob/main/config-linux.md",
+    "status": 200,
+    "finalUrl": "https://github.com/opencontainers/runtime-spec/blob/main/config-linux.md",
+    "pageTitle": "runtime-spec/config-linux.md at main · opencontainers/runtime-spec · GitHub",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "oci-image-spec",
+    "url": "https://github.com/opencontainers/image-spec",
+    "status": 200,
+    "finalUrl": "https://github.com/opencontainers/image-spec",
+    "pageTitle": "GitHub - opencontainers/image-spec: OCI Image Format · GitHub",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "podman-docs",
+    "url": "https://docs.podman.io/",
+    "status": 200,
+    "finalUrl": "https://docs.podman.io/en/latest/",
+    "pageTitle": "What is Podman? — Podman documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "podman-rootless",
+    "url": "https://github.com/containers/podman/blob/main/docs/tutorials/rootless_tutorial.md",
+    "status": 200,
+    "finalUrl": "https://github.com/podman-container-tools/podman/blob/main/docs/tutorials/rootless_tutorial.md",
+    "pageTitle": "podman/docs/tutorials/rootless_tutorial.md at main · podman-container-tools/podman · GitHub",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "reproducible-def",
+    "url": "https://reproducible-builds.org/docs/definition/",
+    "status": 200,
+    "finalUrl": "https://reproducible-builds.org/docs/definition/",
+    "pageTitle": "Definitions &mdash; reproducible-builds.org",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "fedora-pkg-guidelines",
+    "url": "https://docs.fedoraproject.org/en-US/packaging-guidelines/",
+    "status": 200,
+    "finalUrl": "https://docs.fedoraproject.org/en-US/packaging-guidelines/",
+    "pageTitle": "Fedora Packaging Guidelines :: Fedora Docs",
+    "ok": true,
+    "checked": "2026-11-13",
+    "note": "verified manually in a browser (Chrome)",
+    "method": "Chrome"
+  },
+  {
+    "id": "fedora-rpm-portal",
+    "url": "https://developer.fedoraproject.org/deployment/rpm/about.html",
+    "status": 200,
+    "finalUrl": "https://developer.fedoraproject.org/deployment/rpm/about.html",
+    "pageTitle": "RPM Packaging &mdash; Fedora Developer Portal",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "fedora-rpm-tutorial",
+    "url": "https://docs.fedoraproject.org/en-US/package-maintainers/Packaging_Tutorial_2_GNU_Hello/",
+    "status": 200,
+    "finalUrl": "https://docs.fedoraproject.org/en-US/package-maintainers/Packaging_Tutorial_2_GNU_Hello/",
+    "pageTitle": "Packaging Tutorial 2: GNU Hello :: Fedora Docs",
+    "ok": true,
+    "checked": "2026-11-13",
+    "note": "verified manually in a browser (Chrome)",
+    "method": "Chrome"
+  },
+  {
+    "id": "fedora-review-guidelines",
+    "url": "https://fedoraproject.org/wiki/Packaging/ReviewGuidelines",
+    "status": 200,
+    "finalUrl": "https://fedoraproject.org/wiki/Packaging/ReviewGuidelines",
+    "pageTitle": "Packaging:ReviewGuidelines - Fedora Project Wiki",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "fedora-maintainer-docs",
+    "url": "https://docs.fedoraproject.org/en-US/package-maintainers/",
+    "status": 200,
+    "finalUrl": "https://docs.fedoraproject.org/en-US/package-maintainers/",
+    "pageTitle": "Fedora Package Maintainers :: Fedora Docs",
+    "ok": true,
+    "checked": "2026-11-13",
+    "note": "verified manually in a browser (Chrome)",
+    "method": "Chrome"
+  },
+  {
+    "id": "fedora-selinux-quick",
+    "url": "https://docs.fedoraproject.org/en-US/quick-docs/selinux-getting-started/",
+    "status": 200,
+    "finalUrl": "https://docs.fedoraproject.org/en-US/quick-docs/selinux-getting-started/",
+    "pageTitle": "Getting started with SELinux :: Fedora Docs",
+    "ok": true,
+    "checked": "2026-11-13",
+    "note": "verified manually in a browser (Chrome)",
+    "method": "Chrome"
+  },
+  {
+    "id": "koji-docs",
+    "url": "https://docs.pagure.org/koji/",
+    "status": 200,
+    "finalUrl": "https://docs.pagure.org/koji/",
+    "pageTitle": "Overview - koji - Pagure.io",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "bodhi-docs",
+    "url": "https://fedora-infra.github.io/bodhi/latest/",
+    "status": 200,
+    "finalUrl": "https://fedora-infra.github.io/bodhi/latest/",
+    "pageTitle": null,
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "copr-docs",
+    "url": "https://docs.copr.fedorainfracloud.org/",
+    "status": 200,
+    "finalUrl": "https://docs.copr.fedorainfracloud.org/",
+    "pageTitle": "Copr Buildsystem &mdash; COPR documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "rhel-selinux-guide",
+    "url": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/using_selinux/index",
+    "status": 200,
+    "finalUrl": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/using_selinux/index",
+    "pageTitle": "Using SELinux | Red Hat Enterprise Linux | 9 | Red Hat Documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "rhel-selinux-custom",
+    "url": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/using_selinux/writing-a-custom-selinux-policy_using-selinux",
+    "status": 200,
+    "finalUrl": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/using_selinux/writing-a-custom-selinux-policy_using-selinux",
+    "pageTitle": "Chapter 8. Writing a custom SELinux policy | Using SELinux | Red Hat Enterprise Linux | 9 | Red Hat Documentation",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "rh-selinux-quickstart",
+    "url": "https://access.redhat.com/articles/6999267",
+    "status": 200,
+    "finalUrl": "https://access.redhat.com/articles/6999267",
+    "pageTitle": "Quick start to write a custom SELinux policy - Red Hat Customer Portal",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "ostep",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+    "status": 200,
+    "finalUrl": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+    "pageTitle": "Operating Systems: Three Easy Pieces",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "tlpi",
+    "url": "https://man7.org/tlpi/",
+    "status": 200,
+    "finalUrl": "https://man7.org/tlpi/",
+    "pageTitle": "The Linux Programming Interface",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "csapp",
+    "url": "https://csapp.cs.cmu.edu/",
+    "status": 200,
+    "finalUrl": "https://csapp.cs.cmu.edu/",
+    "pageTitle": "CS:APP3e, Bryant and O'Hallaron",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "linkers-loaders",
+    "url": "https://www.iecc.com/linker/",
+    "status": 200,
+    "finalUrl": "https://www.iecc.com/linker/",
+    "pageTitle": "Linkers and Loaders",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "wayland-book",
+    "url": "https://wayland-book.com/",
+    "status": 200,
+    "finalUrl": "https://wayland-book.com/",
+    "pageTitle": "Introduction - The Wayland Protocol",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "selinux-notebook",
+    "url": "https://github.com/SELinuxProject/selinux-notebook",
+    "status": 200,
+    "finalUrl": "https://github.com/SELinuxProject/selinux-notebook",
+    "pageTitle": "GitHub - SELinuxProject/selinux-notebook: The SELinux Notebook · GitHub",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "lfs",
+    "url": "https://www.linuxfromscratch.org/",
+    "status": 200,
+    "finalUrl": "https://www.linuxfromscratch.org/",
+    "pageTitle": "Welcome to Linux From Scratch!",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "lfs-read",
+    "url": "https://www.linuxfromscratch.org/lfs/read.html",
+    "status": 200,
+    "finalUrl": "https://www.linuxfromscratch.org/lfs/read.html",
+    "pageTitle": "Read LFS Online",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "rpm-packaging-guide",
+    "url": "https://rpm-packaging-guide.github.io/",
+    "status": 200,
+    "finalUrl": "https://rpm-packaging-guide.github.io/",
+    "pageTitle": "RPM Packaging Guide",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "drepper-dsohowto",
+    "url": "https://www.akkadia.org/drepper/dsohowto.pdf",
+    "status": 200,
+    "finalUrl": "https://www.akkadia.org/drepper/dsohowto.pdf",
+    "pageTitle": "(PDF document)",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "sdbus-blog",
+    "url": "https://0pointer.net/blog/the-new-sd-bus-api-of-systemd.html",
+    "status": 200,
+    "finalUrl": "https://0pointer.net/blog/the-new-sd-bus-api-of-systemd.html",
+    "pageTitle": "The new sd-bus API of systemd",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "selinux-coloring",
+    "url": "https://opensource.com/business/13/11/selinux-policy-guide",
+    "status": 200,
+    "finalUrl": "https://opensource.com/business/13/11/selinux-policy-guide",
+    "pageTitle": "Your visual how-to guide for SELinux policy enforcement | Opensource.com",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "perf-wiki",
+    "url": "https://perfwiki.github.io/main/",
+    "status": 200,
+    "finalUrl": "https://perfwiki.github.io/main/",
+    "pageTitle": "perf: Linux profiling with performance counters",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "lpc-blog",
+    "url": "https://lpc.events/blog/current/",
+    "status": 200,
+    "finalUrl": "https://lpc.events/blog/current/",
+    "pageTitle": "Linux Plumbers Conference",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "gregg-linuxcon-2014",
+    "url": "https://www.youtube.com/watch?v=SN7Z0eCn0VY",
+    "status": 200,
+    "finalUrl": "https://www.youtube.com/watch?v=SN7Z0eCn0VY",
+    "pageTitle": "Linux Performance Tools, Brendan Gregg, LinuxCon Europe 2014 (channel: DiaMon Workgroup)",
+    "ok": true,
+    "checked": "2026-11-14",
+    "note": "verified via YouTube oEmbed"
+  },
+  {
+    "id": "godbolt-cppcon-2017",
+    "url": "https://www.youtube.com/watch?v=bSkpMdDe4g4",
+    "status": 200,
+    "finalUrl": "https://www.youtube.com/watch?v=bSkpMdDe4g4",
+    "pageTitle": "CppCon 2017: Matt Godbolt “What Has My Compiler Done for Me Lately? Unbolting the Compiler's Lid” (channel: CppCon)",
+    "ok": true,
+    "checked": "2026-11-14",
+    "note": "verified via YouTube oEmbed"
+  },
+  {
+    "id": "jvns-talks",
+    "url": "https://jvns.ca/talks/",
+    "status": 200,
+    "finalUrl": "https://jvns.ca/talks/",
+    "pageTitle": "Talks",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "wizard-debugging",
+    "url": "https://wizardzines.com/zines/debugging/",
+    "status": 200,
+    "finalUrl": "https://wizardzines.com/zines/debugging/",
+    "pageTitle": "Linux debugging tools you'll love",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "jvns-blog",
+    "url": "https://jvns.ca/",
+    "status": 200,
+    "finalUrl": "https://jvns.ca/",
+    "pageTitle": "Julia Evans",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "jvns-kernel-hacker",
+    "url": "https://jvns.ca/blog/2014/09/18/you-can-be-a-kernel-hacker/",
+    "status": 200,
+    "finalUrl": "https://jvns.ca/blog/2014/09/18/you-can-be-a-kernel-hacker/",
+    "pageTitle": "You can be a kernel hacker!",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "gregg-linuxperf",
+    "url": "https://www.brendangregg.com/linuxperf.html",
+    "status": 200,
+    "finalUrl": "https://www.brendangregg.com/linuxperf.html",
+    "pageTitle": "Linux Performance",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "gregg-flamegraphs",
+    "url": "https://www.brendangregg.com/flamegraphs.html",
+    "status": 200,
+    "finalUrl": "https://www.brendangregg.com/flamegraphs.html",
+    "pageTitle": "Flame Graphs",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "gregg-perf-examples",
+    "url": "https://www.brendangregg.com/perf.html",
+    "status": 200,
+    "finalUrl": "https://www.brendangregg.com/perf.html",
+    "pageTitle": "Linux perf Examples",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "lwn-kernel-index",
+    "url": "https://lwn.net/Kernel/Index/",
+    "status": 200,
+    "finalUrl": "https://lwn.net/Kernel/Index/",
+    "pageTitle": "Kernel index [LWN.net]",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "tlpi-code",
+    "url": "https://man7.org/tlpi/code/",
+    "status": 200,
+    "finalUrl": "https://man7.org/tlpi/code/",
+    "pageTitle": "Source code for \"The Linux Programming Interface\"",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "systemd-src",
+    "url": "https://github.com/systemd/systemd",
+    "status": 200,
+    "finalUrl": "https://github.com/systemd/systemd",
+    "pageTitle": "GitHub - systemd/systemd: The systemd System and Service Manager · GitHub",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "libfprint-src",
+    "url": "https://gitlab.freedesktop.org/libfprint/libfprint",
+    "status": 200,
+    "finalUrl": "https://gitlab.freedesktop.org/libfprint/libfprint",
+    "pageTitle": "Making sure you're not a bot!",
+    "ok": false,
+    "checked": "2026-11-14",
+    "note": "bot-challenge page; needs browser verification"
+  },
+  {
+    "id": "crun-src",
+    "url": "https://github.com/containers/crun",
+    "status": 200,
+    "finalUrl": "https://github.com/containers/crun",
+    "pageTitle": "GitHub - containers/crun: A fast and lightweight fully featured OCI runtime and C library for running containers · GitHub",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "runc-src",
+    "url": "https://github.com/opencontainers/runc",
+    "status": 200,
+    "finalUrl": "https://github.com/opencontainers/runc",
+    "pageTitle": "GitHub - opencontainers/runc: CLI tool for spawning and running containers according to the OCI specification · GitHub",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "createrepo-src",
+    "url": "https://github.com/rpm-software-management/createrepo_c",
+    "status": 200,
+    "finalUrl": "https://github.com/rpm-software-management/createrepo_c",
+    "pageTitle": "GitHub - rpm-software-management/createrepo_c: C implementation of the createrepo. · GitHub",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "bpftrace-src",
+    "url": "https://github.com/bpftrace/bpftrace",
+    "status": 200,
+    "finalUrl": "https://github.com/bpftrace/bpftrace",
+    "pageTitle": "GitHub - bpftrace/bpftrace: High-level tracing language for Linux · GitHub",
+    "ok": true,
+    "checked": "2026-11-14"
+  },
+  {
+    "id": "hyprland-wiki",
+    "url": "https://wiki.hypr.land/",
+    "status": 200,
+    "finalUrl": "https://wiki.hypr.land/",
+    "pageTitle": null,
+    "ok": true,
+    "checked": "2026-11-14"
+  }
+]
