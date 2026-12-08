@@ -6,13 +6,13 @@
 - **Static-first:** `npm run build` produces `dist/` with relative paths; no server, account or backend.
 - **Content layer:** typed records in `src/content/` (schema in `types.ts`). Pages render data; search documents, flashcards, quiz scopes, glossary and command reference are derived from the same records. Lab code is imported from `examples/` with Vite `?raw`, so displayed code is the tested code.
 - **State:** `src/lib/store.ts` — one versioned localStorage document, a `useSyncExternalStore` hook, cross-tab sync, and `sanitize()` that validates both stored and imported data.
-- **Design:** the Linux stack drawn as seven coloured strata (hardware → operations). Every lesson, topic, diagram node and glossary term carries a layer, shown as colour *and* text. Light theme: cool paper with cobalt; dark theme: blue-slate with amber. The theme follows the OS preference until changed.
+- **Design:** a "kernel console" look — monospace system chrome, square edges, a faint grid, and the dashboard drawn as a boot log. The Linux stack is seven layers (hardware → operations), each with its own vivid colour; every lesson, topic, diagram node and glossary term carries a layer, shown as colour *and* text. Dark theme: near-black with amber; light theme: warm paper with burnt orange, with all text colours at or above WCAG AA contrast. The sidebar marks the current page with a bracket-corner focus frame and a per-letter hover wave (disabled under reduced motion). Tokens live at the top of `src/styles/app.css`; the theme follows the OS preference until changed.
 
 ## Implemented
 
 | Brief section | Status |
 |---|---|
-| A. Dashboard | Hero with stack explorer, progress, continue-learning, recent, saved, today’s lab, safe-lab warning, roadmap overview |
+| A. Dashboard | Boot-sequence hero: a dmesg-style log built from real progress, unit status and a 16-segment progress bus; boot stages (the seven-layer stack explorer); next unit with today’s lab and its first command; recent and saved journals; safe-lab warning; roadmap grouped by phase with per-week status; study loop |
 | B. Roadmap | All 16 weeks with objectives, prerequisites (linked), time, concepts with collapsible depth, vocabulary, mental model + diagram, explained commands with risk labels, labs, expected observations, mistakes, checkpoint with hints/model answers, resources, checklist, 0–3 self-rating, notes |
 | C. Encyclopedia | All 26 topics with every required field plus distribution notes |
 | D. Diagrams | All 12, keyboard-navigable (arrow keys, Home/End), step-through, inline details, full text alternatives, layer shown as text |

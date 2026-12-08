@@ -1,6 +1,6 @@
 # Linux Systems Lab — From Kernel to Distribution
 
-A static, local-first learning site built from [`linux-systems-learning-guide.md`](linux-systems-learning-guide.md). It teaches how a Fedora system works from the CPU/kernel boundary through userspace, desktop integration, security, native builds, RPM packaging, repositories and containers.
+A static, local-first learning site that teaches how a Fedora system works from the CPU/kernel boundary through userspace, desktop integration, security, native builds, RPM packaging, repositories and containers.
 
 What it contains: a 16-week roadmap, 26 encyclopedia topics, 12 interactive diagrams, 16 labs, 12 diagnose-the-failure cases, 62 interview questions with model answers, a capstone workspace, a glossary (156 terms, 186 generated flashcards), a command reference (147 commands with risk labels, 107 run on the reference machine), 43 quiz questions, a resource library (107 links, 106 verified), and study tools: progress, self-ratings, notes, bookmarks, spaced-repetition flashcards, quizzes, an open-questions list, a lab journal and JSON export/import.
 
