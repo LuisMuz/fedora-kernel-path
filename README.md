@@ -79,3 +79,7 @@ One localStorage key, `lsl:v1`: completion state, self-ratings, notes, bookmarks
 ## Accuracy notes
 
 Commands marked “checked” were run on Fedora 44 Workstation (kernel 7.2, systemd 259, GCC 16.2, DNF5 5.4, RPM 6.0, x86_64) on 2026-11-13. Each lab states which steps were and were not executed by the authors. See [`docs/IMPLEMENTATION.md`](docs/IMPLEMENTATION.md) for details and known limitations.
+
+## License
+
+[MIT](LICENSE) — this covers the site's code, its course content and the files in `examples/`. External resources linked from the site belong to their respective authors.
