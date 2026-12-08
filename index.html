@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A structured, hands-on course on how a Fedora Linux system works — from the kernel boundary to packaging and containers." />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Linux Systems Lab — From Kernel to Distribution</title>
+    <script>
+      // Apply the saved or system theme before first paint to avoid a flash.
+      (function () {
+        try {
+          var s = JSON.parse(localStorage.getItem('lsl:v1') || '{}');
+          var t = s && s.settings && s.settings.theme;
+          if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Linux Systems Lab needs JavaScript for navigation, progress tracking and interactive diagrams.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
